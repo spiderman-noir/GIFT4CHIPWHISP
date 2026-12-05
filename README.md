@@ -3,6 +3,6 @@
 <div align"center">
 <table>
 <tr>
-<th>neko neko nii</th>
+<th> ${{\color{#C04C21}\normalsize{\textsf{test}}}}$ </th>
 </tr>
 </table>

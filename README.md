@@ -2,10 +2,12 @@
 
 <br>
 
-<div align"center">
+<div align="center">
 <table>
 <tr>
-<td> ${{\color{#738085}\normalsize{\textsf{test}}}}$ </td>
+<td>${{\color{#C04C21}\normalsize{\textsf{text}}}}$</td>
 </tr>
 </table>
 </div>
+
+<br>

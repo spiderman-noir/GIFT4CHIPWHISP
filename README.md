@@ -2,7 +2,8 @@
 
 <br>
 
-<div align"center"> <table>
+<div align"center">
+<table>
 <tr>
 <th> ${{\color{#738085}\normalsize{\textsf{test}}}}$ </th>
 </tr>

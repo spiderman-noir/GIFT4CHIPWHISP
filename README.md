@@ -15,13 +15,27 @@ ${{\color{#7e898c}\normalsize{\textsf{[tiny info idk]}}}}$
 <div align="center">
 <table>
 <tr>
-<td>${{\color{#7e898c}\normalsize{\textsf{[insert names you use, limit is 4 but add more if youd like :0]}}}}$</td>
+<td>${{\color{#7e898c}\normalsize{\textsf{⠀⠀name1⠀⠀name2⠀⠀name3⠀⠀name4}}}}$</td>
+</tr>
+</table>
+</div>
+
+##### uhh put anyyy name here idk or just put fucking one😳😳
+
+<br><br>
+
+<p align="center">
+${{\color{#7e898c}\normalsize{\textsf{[⠀⠀typology⠀⠀1⠀⠀2⠀⠀3]}}}}$
+
+##### do you even know yours??😭 just put introvert/extrovert idk if you dont
+<br><br>
+
+<div align="center">
+<table>
+<tr>
+<td>${{\color{#7e898c}\normalsize{\textsf{[status/quote, any]}}}}$</td>
 </tr>
 </table>
 </div>
 
 <br><br>
-
-<p align="center">
-${{\color{#7e898c}\normalsize{\textsf{[typology if you have one, or just put fucking introvert/extrovert idk]}}}}$
-

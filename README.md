@@ -5,7 +5,7 @@
 <div align="center">
 <table>
 <tr>
-<td>${{\color{#C04C21}\normalsize{\textsf{text}}}}$</td>
+<td>${{\color{#7e898c}\normalsize{\textsf{text}}}}$</td>
 </tr>
 </table>
 </div>

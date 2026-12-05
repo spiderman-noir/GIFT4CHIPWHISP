@@ -1,13 +1,23 @@
 ### uhh hi i make this for cool william haha
 
-<br>
+<br><br>
+
+<p align="center">
+[insert stupid dumb dumb image]
+
+<br><br>
+
+<p align="center">
+${{\color{#7e898c}\normalsize{\textsf{[insert names you use, limit is 4 but add more if youd like :0}}}}$
+
+<br><br>
 
 <div align="center">
 <table>
 <tr>
-<td>${{\color{#7e898c}\normalsize{\textsf{text}}}}$</td>
+<td>${{\color{#7e898c}\normalsize{\textsf{[insert names you use, limit is 4 but add more if youd like :0}}}}$</td>
 </tr>
 </table>
 </div>
 
-<br>
+<br><br>
